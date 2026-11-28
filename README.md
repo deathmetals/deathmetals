@@ -25,7 +25,7 @@ ${ \space }$
 
 ${ \space }$
 
-<img width="181" height="200" alt="image" src="https://github.com/user-attachments/assets/a4ea0c2f-045a-43bb-8f0b-18c4c13ad113" />
+<img width="377" height="377" alt="image" src="https://github.com/user-attachments/assets/f113d08c-5542-4f36-aecd-ffb7d69953b9" />
 
 ${\space}$
 
