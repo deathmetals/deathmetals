@@ -23,15 +23,5 @@ ${ \space }$
 <details>
 <summary>${\color{#a99385} extra }$</summary>
 
-${ \space }$
-
-<img width="377" height="377" alt="image" src="https://github.com/user-attachments/assets/f113d08c-5542-4f36-aecd-ffb7d69953b9" />
-
-${\space}$
-
-${\color{#635467} 04:15 \space AM[Angel boy] \space whispers: \space Kaworu \space : \space it's \space ok \space Shinji \space I'll \space feed \space you}$
-${\color{#635467} 04:16 \space AM[Angel boy] \space whispers: \space I'll \space be \space the \space one \space forcefeeding \space you \space amazing \space food}$
-
-[@nameless-boy](https://github.com/nameless-boy)
 
 </details>
