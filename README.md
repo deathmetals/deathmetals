@@ -18,11 +18,3 @@ ${\color{#726675} rmking \space again \space wip. }$
 
 
 ${ \space }$
-
-
-<details>
-<summary>${\color{#a99385} extra }$</summary>
-
-<img width="377" height="377" alt="image" src="https://github.com/user-attachments/assets/11b41bcd-7c4e-4a1a-99ee-7c18e168c054" />
-
-</details>
